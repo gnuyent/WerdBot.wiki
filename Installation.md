@@ -30,8 +30,6 @@ node werd.js
 
 That's it!
 
-If you want to see all the commands together:
-
 ```
 cd ~/Desktop
 git clone https://github.com/gnuyent/WerdBot.git
