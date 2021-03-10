@@ -1,3 +1,3 @@
 # Werdbot Wiki
-## [Home](home)
-## [Command List](commands)
+### [Home](home)
+### [Command List](commands)
