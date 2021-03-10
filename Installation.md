@@ -2,7 +2,19 @@
 
 Before running the bot, you must install [NodeJS v10+](https://nodejs.org/en/) and [git](https://git-scm.com/) for your respective operating system.
 
-Then, clone the repository to an easily-accessible directory:
+## Quick Start
+```
+cd ~/Desktop
+git clone https://github.com/gnuyent/WerdBot.git
+cd WerdBot
+nano config.json
+npm install --production
+node werd.js
+```
+
+## Extended
+
+Clone the repository to an easily-accessible directory:
 
 ```
 cd ~/Desktop # Example location
@@ -29,12 +41,3 @@ node werd.js
 ```
 
 That's it!
-
-```
-cd ~/Desktop
-git clone https://github.com/gnuyent/WerdBot.git
-cd WerdBot
-nano config.json
-npm install --production
-node werd.js
-```
