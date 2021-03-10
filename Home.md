@@ -1,3 +1,3 @@
-Welcome to the WerdBot wiki!
-
-Navigate using the sidebar on the right.
+# Werdbot Wiki
+### [Home](home)
+### [Command List](commands)
