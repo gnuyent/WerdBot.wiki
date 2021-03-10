@@ -1,5 +1,4 @@
 # Installation
-## Prerequisites
 
 Before running the bot, you must install [NodeJS v10+](https://nodejs.org/en/) and [git](https://git-scm.com/) for your respective operating system.
 
