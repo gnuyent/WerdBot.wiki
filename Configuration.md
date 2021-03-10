@@ -1,6 +1,5 @@
-`config.json`
-
 ```
+// config.json
 {
     "prefix": "!",
     "token": ""
