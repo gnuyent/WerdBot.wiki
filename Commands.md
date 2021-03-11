@@ -12,6 +12,15 @@ Example:
 !d
 ```
 
+## Word
+
+```
+<prefix>m <word>
+Example:
+!m robot
+!m occam's razor
+```
+
 ## Dice roller
 
 ```
