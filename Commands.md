@@ -12,7 +12,7 @@ Example:
 !d
 ```
 
-## Word
+## Dictionary Search
 
 ```
 <prefix>m <word>
