@@ -11,4 +11,4 @@
 
 `token`: bot token found in developer portal
 
-`mwkey`: API key for Merriam-Webster
+`mwkey`: API key for [Merriam-Webster](https://dictionaryapi.com/)
